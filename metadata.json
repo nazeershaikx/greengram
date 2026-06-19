@@ -1,0 +1,6 @@
+{
+  "name": "GreenGram",
+  "description": "GreenGram is a smart waste management ecosystem supporting IoT bins, segregation guides, schedules, pick-up requests, community leaderboards, green rewards, and multi-user roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
